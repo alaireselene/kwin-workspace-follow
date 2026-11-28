@@ -1,6 +1,8 @@
 # KWin Workspace Follow
 
-[Xem video demo](demo.mp4) · Một cửa sổ thử theo focus qua cả năm workspace.
+Một cửa sổ thử theo focus qua cả năm workspace.
+
+https://github.com/user-attachments/assets/f7a5360a-a3a0-4246-adfe-e053fc13069a
 
 Tiện ích KWin đưa cửa sổ đang chọn sang workspace đích và giữ focus trên cửa sổ đó. Phím tắt áp dụng cho năm virtual desktop đầu tiên. [Mã KWin script](package/contents/code/main.js)
 
