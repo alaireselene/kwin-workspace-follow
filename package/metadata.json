@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Id": "workspace-follow",
+    "Name": "Move Window and Follow",
+    "Description": "Move the focused window to a virtual desktop and switch to it."
+  },
+  "KPackageStructure": "KWin/Script",
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}
